@@ -38,10 +38,8 @@ escenario1_saucedemo/
 python -m venv venv
 
 # 2. Activar entorno virtual
-# En Windows:
 venv\Scripts\activate
-# En Mac/Linux:
-source venv/bin/activate
+
 
 # 3. Instalar dependencias
 pip install -r requirements.txt
